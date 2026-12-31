@@ -115,7 +115,7 @@ add_action(
 add_action(
 	'rest_api_init',
 	static function (): void {
-		foreach ( array( 'voorbeeld', 'maken', 'toepassen', 'stoppen', 'losmaken' ) as $actie ) {
+		foreach ( array( 'voorbeeld', 'maken', 'toepassen', 'stoppen', 'losmaken', 'opkomst' ) as $actie ) {
 			register_rest_route(
 				'lp-agenda/v1',
 				'/(?P<id>\d+)/' . $actie,
