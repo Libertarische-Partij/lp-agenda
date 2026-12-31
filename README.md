@@ -27,12 +27,19 @@ Mogelijk zijn: elke week, elke maand op dezelfde weekdag (tweede vrijdag), op de
 
 Elke datum is een gewoon evenement. Zet je de plugin uit, dan blijven alle datums bestaan en staan ze allemaal in de lijst.
 
+## Aanmeldingen en statistieken
+
+- Staat er een Gravity Forms-formulier in een evenement, dan bewaart LP Agenda bij elke nieuwe inzending het evenement en de datum. In **Formulieren → Inzendingen** is dat de kolom *Evenement*; je kunt erop filteren en hij gaat mee in een export. Het formulier zelf verandert niet.
+- **Evenementen → Statistieken** toont per jaar het aantal evenementen, aanmeldingen en aanwezigen, per categorie, tag en maand. De opkomst vul je daar na afloop in.
+
 ## Techniek
 
 - `includes/regels.php`: datums berekenen. Test: `php tests/regels-test.php`.
 - `includes/reeks.php`: datums maken en bijwerken via de functies van The Events Calendar.
 - `includes/beheer.php` en `beheer.js`: het vak in de editor.
 - `includes/weergave.php`: wat bezoekers zien.
+- `includes/aanmeldingen.php`: koppeling met Gravity Forms.
+- `includes/statistieken.php`: de statistiekenpagina.
 
 ## Updates
 
